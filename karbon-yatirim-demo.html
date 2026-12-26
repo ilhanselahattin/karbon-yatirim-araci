@@ -196,8 +196,7 @@
 
   <footer>
     Bu araç, stochastic-cbam-engine yazılımının değiştirilmiş sürümüdür.
-    Geliştiren: Selahattin İlhan
-    (<a href="https://orcid.org/0009-0007-4824-752X">ORCID</a>) ·
+    Geliştiren: Selahattin İlhan ·
     Lisans: AGPL-3.0, ek şart 7(b) ·
     <a href="https://github.com/ilhanselahattin/stochastic-cbam-engine">Kaynak kod</a> ·
     <a href="https://doi.org/10.5281/zenodo.22116999">Zenodo arşivi</a>
@@ -208,7 +207,6 @@
 Türk ihracatçılar için açık kaynaklı CBAM maliyet hesaplayıcısı.
 
 Copyright (C) 2026 Selahattin İlhan &lt;https://github.com/ilhanselahattin>
-ORCID: 0009-0007-4824-752X
 https://github.com/ilhanselahattin/stochastic-cbam-engine
 
 Lisans: GNU Affero General Public License, sürüm 3 veya sonrası
@@ -294,8 +292,8 @@ aşağıdakileri **korumak zorundasınız**:
 3. **[`CITATION.cff`](CITATION.cff) dosyası** ve içindeki yazar künyesi.
 
 4. **Yazılımın ürettiği çıktılardaki künye.** `hesapla.R` ve `R/report.R`
-   tarafından üretilen konsol çıktısı ve HTML raporlar, yazar adını, ORCID
-   kimliğini ve lisans bilgisini taşır. Bu künye kaldırılamaz veya
+   tarafından üretilen konsol çıktısı ve HTML raporlar, yazar adını
+   ve lisans bilgisini taşır. Bu künye kaldırılamaz veya
    gizlenemez.
 
 Kendi adınızı, telif bildiriminizi ve katkınızı bunlara **ekleyebilirsiniz**;
@@ -317,7 +315,7 @@ preserve**:
 3. the [`CITATION.cff`](CITATION.cff) file and the author metadata it contains;
 4. the attribution block embedded in the software's output — the console
    output and HTML reports produced by `hesapla.R` and `R/report.R` carry the
-   author's name, ORCID identifier, and licence information, and this block
+   author's name and licence information, and this block
    may not be removed or obscured.
 
 You **may add** your own name, copyright notice, and record of your
@@ -374,7 +372,6 @@ type: software
 authors:
   - family-names: "İlhan"
     given-names: "Selahattin"
-    orcid: "https://orcid.org/0009-0007-4824-752X"
 repository-code: "https://github.com/ilhanselahattin/stochastic-cbam-engine"
 license: AGPL-3.0-or-later
 version: 1.0.0
@@ -1743,7 +1740,7 @@ const { ortak, gorunurYap } = __m["ortak.js"];
 const TABAN = new URL(".", __url);
 const VERI = new URL("../data/web/", TABAN);
 const KUNYE = {
-  ad: "stochastic-cbam-engine", yazar: "Selahattin İlhan", orcid: "0009-0007-4824-752X",
+  ad: "stochastic-cbam-engine", yazar: "Selahattin İlhan",
   lisans: "AGPL-3.0-or-later", kaynak: "https://github.com/ilhanselahattin/stochastic-cbam-engine",
 };
 
@@ -3680,7 +3677,7 @@ ${v.kiyas ? `<h3>Tesisiniz diğerlerine göre nerede?</h3>${ac(v.kiyas)}` : ""}<
 <section><h2>Ek 5. Yöntem</h2>${ac(yontem)}</section>
 <section><h2>Ek 6. Kaynaklar</h2>${kaynakHtml(P, d.kurgusal)}${b.parca.kaynak}</section>
 <footer class="rap-kunye"><p>Rapor tarihi: ${gun}. Parametre sürümü: ${esc(P.surum)}. Veri sürümü: ${esc(m.s.veri_surumu)}.</p>
-<p>Karbon Yatırım Aracı, Selahattin İlhan'ın <a href="https://github.com/ilhanselahattin/stochastic-cbam-engine">stochastic-cbam-engine</a> yazılımı temel alınarak geliştirildi (değiştirilmiş sürüm). Telif hakkı © 2026 Selahattin İlhan, <a href="https://orcid.org/0009-0007-4824-752X">ORCID 0009-0007-4824-752X</a>. Lisans: AGPL-3.0-or-later ve ek şart 7(b): yazar atfı korunur. Arşiv: <a href="https://doi.org/10.5281/zenodo.22116999">doi.org/10.5281/zenodo.22116999</a>.</p>
+<p>Karbon Yatırım Aracı, Selahattin İlhan'ın <a href="https://github.com/ilhanselahattin/stochastic-cbam-engine">stochastic-cbam-engine</a> yazılımı temel alınarak geliştirildi (değiştirilmiş sürüm). Telif hakkı © 2026 Selahattin İlhan. Lisans: AGPL-3.0-or-later ve ek şart 7(b): yazar atfı korunur. Arşiv: <a href="https://doi.org/10.5281/zenodo.22116999">doi.org/10.5281/zenodo.22116999</a>.</p>
 <p>Yazı tipi: Inter Tight'ın küçültülmüş sürümü (The Inter Project Authors), SIL Open Font License 1.1. Hiçbir garanti verilmez. Bu rapor beyan, yatırım veya fiyatlama kararı için tek başına yeterli değildir. Çelişki halinde resmî mevzuat metni geçerlidir.</p></footer></div></body></html>`;
 }
 

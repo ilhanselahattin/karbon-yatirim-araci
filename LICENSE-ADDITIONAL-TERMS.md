@@ -28,8 +28,8 @@ aşağıdakileri **korumak zorundasınız**:
 3. **[`CITATION.cff`](CITATION.cff) dosyası** ve içindeki yazar künyesi.
 
 4. **Yazılımın ürettiği çıktılardaki künye.** `hesapla.R` ve `R/report.R`
-   tarafından üretilen konsol çıktısı ve HTML raporlar, yazar adını, ORCID
-   kimliğini ve lisans bilgisini taşır. Bu künye kaldırılamaz veya
+   tarafından üretilen konsol çıktısı ve HTML raporlar, yazar adını
+   ve lisans bilgisini taşır. Bu künye kaldırılamaz veya
    gizlenemez.
 
 Kendi adınızı, telif bildiriminizi ve katkınızı bunlara **ekleyebilirsiniz**;
@@ -51,7 +51,7 @@ preserve**:
 3. the [`CITATION.cff`](CITATION.cff) file and the author metadata it contains;
 4. the attribution block embedded in the software's output — the console
    output and HTML reports produced by `hesapla.R` and `R/report.R` carry the
-   author's name, ORCID identifier, and licence information, and this block
+   author's name and licence information, and this block
    may not be removed or obscured.
 
 You **may add** your own name, copyright notice, and record of your
