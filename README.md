@@ -12,4 +12,4 @@ Hesap tarayıcınızda yapılır; girdiğiniz veriler bir sunucuya gönderilmez.
 
 Copyright (C) 2026 Selahattin İlhan. AGPL-3.0-or-later; tam metin [LICENSE](LICENSE), ek şart [LICENSE-ADDITIONAL-TERMS.md](LICENSE-ADDITIONAL-TERMS.md), bildirimler [NOTICE](NOTICE), atıf künyesi [CITATION.cff](CITATION.cff).
 
-Hesap motoru, [stochastic-cbam-engine](https://github.com/ilhanselahattin/stochastic-cbam-engine) yazılımının değiştirilmiş sürümüdür. Sayfalara gömülü yazı tipleri (Archivo ve IBM Plex Sans'ın küçültülmüş sürümü) SIL Open Font License 1.1 ile lisanslıdır; lisans metinleri sayfaların içindedir.
+Hesap motoru, [stochastic-cbam-engine](https://github.com/ilhanselahattin/stochastic-cbam-engine) yazılımının değiştirilmiş sürümüdür. Sayfalara gömülü yazı tipi (Inter Tight'ın küçültülmüş sürümü) SIL Open Font License 1.1 ile lisanslıdır; tam metin [OFL-Inter-Tight.txt](OFL-Inter-Tight.txt) dosyasında ve sayfaların içindedir.
