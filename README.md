@@ -1,6 +1,6 @@
-# Karbon Yatırım Aracı
+# KarbonEşik
 
-Çelik üreticileri için karbon yatırımı hesaplayıcısı. Tesis bilgilerinden yola çıkarak AB'nin sınırda karbon düzenlemesinin (SKDM) maliyetini tahmin eder, hangi yatırımın hangi karbon fiyatında ve hangi yıl kazandırabileceğini gösterir ve indirilebilir bir rapor hazırlar.
+Karbonomi girişiminin aracı. Çelik üreticileri için karbon yatırımı hesaplayıcısı. Tesis bilgilerinden yola çıkarak AB'nin sınırda karbon düzenlemesinin (SKDM) maliyetini tahmin eder, hangi yatırımın hangi karbon fiyatında ve hangi yıl kazandırabileceğini gösterir ve indirilebilir bir rapor hazırlar.
 
 **Site:** https://ilhanselahattin.github.io/karbon-yatirim-araci/
 
